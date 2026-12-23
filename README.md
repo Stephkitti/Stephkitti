@@ -5,10 +5,7 @@
 </p>
 
 <div align="center">
-<pre>
   ╱|、
 (˚ˎ 。7  
  |、˜〵          
 じしˍ,)ノ
-</pre>
-</div>
