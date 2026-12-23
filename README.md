@@ -4,8 +4,9 @@
   <img src="https://komarev.com/ghpvc/?username=Stephkitti&label=☆&color=c3adaa&style=flat">
 </p>
 
-<div align="center">
-  ╱|、
-(˚ˎ 。7  
- |、˜〵          
-じしˍ,)ノ
+<p align="center">
+⠀⠀╱|、⠀⠀⠀⠀<br>
+(˚ˎ 。7⠀⠀⠀⠀<br>
+⠀|、˜〵⠀⠀⠀⠀<br>
+じしˍ,)ノ⠀⠀
+</p>
