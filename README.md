@@ -4,11 +4,10 @@
   <img src="https://komarev.com/ghpvc/?username=Stephkitti&label=☆&color=c3adaa&style=flat">
 </p>
 
-$$
-\begin{array}{l}
-\text{\ \ \ ╱|、} \\
-\text{(˚ˎ 。7} \\
-\text{\ |、˜〵} \\
-\text{じしˍ,)ノ}
-\end{array}
-$$
+<p align="center">
+⠀⠀╱|、⠀⠀⠀⠀<br>
+(˚ˎ 。7⠀⠀⠀⠀<br>
+⠀|、˜〵⠀⠀⠀⠀<br>
+じしˍ,)ノ⠀⠀
+</p>
+
